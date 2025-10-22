@@ -1,0 +1,8 @@
+C:\Users\jasha\source\repos\BFS-DFS-Graph\bin\Debug\BFS-DFS-Graph.exe.config
+C:\Users\jasha\source\repos\BFS-DFS-Graph\bin\Debug\BFS-DFS-Graph.exe
+C:\Users\jasha\source\repos\BFS-DFS-Graph\bin\Debug\BFS-DFS-Graph.pdb
+C:\Users\jasha\source\repos\BFS-DFS-Graph\obj\Debug\BFS-DFS-Graph.csproj.AssemblyReference.cache
+C:\Users\jasha\source\repos\BFS-DFS-Graph\obj\Debug\BFS-DFS-Graph.csproj.CoreCompileInputs.cache
+C:\Users\jasha\source\repos\BFS-DFS-Graph\obj\Debug\BFS-DFS-Graph.exe
+C:\Users\jasha\source\repos\BFS-DFS-Graph\obj\Debug\BFS-DFS-Graph.pdb
+C:\Users\jasha\source\repos\BFS-DFS-Graph\obj\Debug\BFS-DFS-Graph.exe.config
